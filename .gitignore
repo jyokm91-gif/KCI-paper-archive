@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# DB & Logs (실행 시 생성되는 파일)
+*.db
+*.log
+
+# 대용량 참고자료 (CSV 72MB)
+references/한국연구재단_KCI논문정보_20240229.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
